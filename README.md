@@ -2,4 +2,4 @@
 
 **Reel is a tool, that you can use to download directly from Youtube, Instagram, Tiktok, Soundcloud and Twitter**
 
-*if wanting to download from instagram, you need to signup with your account. None of your data is accesed by the application, and it only stores the session-token. It never sees your password*
+*everything works without login. If you want to download Instagram stories you need to be logged in with an account, which you can do under Settings -> Accounts. The application does not see your password, it only sees the session_id after successfully being connected.*
